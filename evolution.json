@@ -1,0 +1,39 @@
+{
+  "stages": [
+    {
+      "id": "seed",
+      "name": "Seed",
+      "min": 0,
+      "max": 2
+    },
+    {
+      "id": "sprout",
+      "name": "Sprout",
+      "min": 3,
+      "max": 9
+    },
+    {
+      "id": "sapling",
+      "name": "Sapling",
+      "min": 10,
+      "max": 29
+    },
+    {
+      "id": "youngtree",
+      "name": "Young Tree",
+      "min": 30,
+      "max": 79
+    },
+    {
+      "id": "mature",
+      "name": "Mature Tree",
+      "min": 80,
+      "max": 99999
+    }
+  ],
+  "points": {
+    "per_habit_complete": 2,
+    "daily_all_complete_bonus": 5,
+    "streak_bonus_per_day": 1
+  }
+}
